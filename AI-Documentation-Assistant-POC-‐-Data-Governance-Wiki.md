@@ -1,5 +1,3 @@
-# AI Documentation Assistant POC - Data Governance Wiki
-
 Welcome to the Data Governance documentation for the AI Documentation Assistant POC project. This wiki provides comprehensive coverage of database schemas, data transformations, and API contracts.
 
 ## Project Overview
