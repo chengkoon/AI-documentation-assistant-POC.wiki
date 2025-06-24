@@ -1,3 +1,6 @@
+Here's the updated page content with the new information integrated:
+
+```markdown
 This page documents the OpenAPI specification, API contracts, and how external systems consume data from the AI Documentation Assistant POC.
 
 ## OpenAPI Specification
@@ -59,6 +62,7 @@ paths:
   {
     "id": 1,
     "title": "Sample Post Title",
+    "subtitle": "Sample Post Subtitle", 
     "content": "This is the content of the post...",
     "createdAt": "2025-06-19T10:30:00Z",
     "updatedAt": "2025-06-19T10:30:00Z"
@@ -83,6 +87,9 @@ Post:
     title:
       type: string
       description: Title of the post
+    subtitle:
+      type: string
+      description: Subtitle of the post
     content:
       type: string
       description: Content of the post
@@ -106,6 +113,7 @@ Post:
 |-------|------|----------|--------|-------------|-------------|
 | `id` | `integer` | ✅ | `int64` | Unique post identifier | Auto-generated, immutable |
 | `title` | `string` | ✅ | - | Post title | Max 255 characters |
+| `subtitle` | `string` | ❌ | - | Post subtitle | Max 500 characters, nullable |
 | `content` | `string` | ✅ | - | Post content | Unlimited length |
 | `createdAt` | `string` | ❌ | `date-time` | Creation timestamp | ISO 8601 format, UTC |
 | `updatedAt` | `string` | ❌ | `date-time` | Last update timestamp | ISO 8601 format, UTC |
@@ -207,6 +215,7 @@ return ResponseEntity.ok(posts);
 interface Post {
   id: number;
   title: string;
+  subtitle?: string;
   content: string;
   createdAt?: string;
   updatedAt?: string;
@@ -395,3 +404,6 @@ public void shouldReturnAllPosts() {
 - **Previous**: [Data Transformation Layers](Data-Transformation-Layers) - Understanding data preparation
 - **Next**: [Error Handling & Data Integrity](Error-Handling-and-Data-Integrity) - Handling API errors
 - **See Also**: [Monitoring & Best Practices](Monitoring-and-Best-Practices) - API monitoring and optimization
+
+*Last updated: [Current Timestamp]*
+```
